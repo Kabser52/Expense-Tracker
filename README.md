@@ -26,7 +26,7 @@ A simple expense tracking application developed using C#. This project was creat
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/Kabser52/C-Expense-Tracker.git
+   git clone https://github.com/Kabser52/Expense-Tracker.git
    ```
 2. Open the project in Visual Studio.
 3. Build and run the application.
